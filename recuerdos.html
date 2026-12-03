@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#422650">
+  <title>Historial de recuerdos | Eventos Amy</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="memories-hero">
+    <nav class="main-nav" aria-label="Navegación de recuerdos">
+      <a class="brand" href="index.html" aria-label="Eventos Amy, página principal">
+        <img class="brand__logo" src="images/logo.png" alt="">
+        <span class="brand__name">Eventos Amy</span>
+      </a>
+      <a class="main-nav__back" href="index.html">← Volver al catálogo</a>
+    </nav>
+    <div class="memories-hero__content">
+      <p class="eyebrow">Un álbum para volver a sentirlo</p>
+      <h1>Historial de recuerdos</h1>
+      <p>Cada fiesta deja una historia. Aquí reuniremos, por fecha, las fotos y videos de las celebraciones que Eventos Amy ha compartido con sus clientes.</p>
+    </div>
+  </header>
+
+  <main class="memories-main">
+    <!-- GUÍA VERDE: cuando agregues el primer recuerdo, puedes borrar este aviso vacío. -->
+    <section class="memories-empty" aria-label="Todavía no hay recuerdos publicados">
+      <h2>Cada celebración merece volver a vivirse</h2>
+      <p>Pronto encontrarás aquí momentos reales de bodas, cumpleaños, bautizos y mucho más. Para sumar uno, usa la plantilla de este archivo y guarda tus fotos en <strong>images/recuerdos/</strong> y tus videos en <strong>videos/recuerdos/</strong>.</p>
+    </section>
+
+    <section class="memory-grid" aria-label="Recuerdos de eventos realizados">
+      <article class="memory-card">
+        <div class="memory-card__media">
+          <img src="images/2.1.jpeg" alt="Decoración de la celebración" loading="lazy">
+          <video controls preload="metadata" poster="images/recuerdos/fiesta-ejemplo.jpg">
+            <source src="videos/1.1.mp4" type="video/mp4">
+            Tu navegador no puede reproducir este video.
+          </video>
+        </div>
+        <div class="memory-card__body">
+          <p class="memory-card__date"><time datetime="2026-08-15">15 de agosto de 2026</time></p>
+          <h2>Nombre de la celebración</h2>
+          <p>Cuenta en una frase qué hizo especial este encuentro y qué detalles preparó Eventos Amy.</p>
+        </div>
+      </article>
+      <section class="memory-grid" aria-label="Recuerdos de eventos realizados">
+      <article class="memory-card">
+        <div class="memory-card__media">
+          <img src="images/2.3.jpeg" alt="Decoración de la celebración" loading="lazy">
+          <video controls preload="metadata" poster="images/recuerdos/fiesta-ejemplo.jpg">
+            <source src="videos/1.2.mp4" type="video/mp4">
+            Tu navegador no puede reproducir este video.
+          </video>
+        </div>
+        <div class="memory-card__body">
+          <p class="memory-card__date"><time datetime="2026-08-15">15 de agosto de 2026</time></p>
+          <h2>Nombre de la celebración</h2>
+          <p>Cuenta en una frase qué hizo especial este encuentro y qué detalles preparó Eventos Amy.</p>
+        </div>
+      </article>
+      <!--
+        GUÍA VERDE PARA AGREGAR UN RECUERDO:
+        1. Copia la plantilla completa de abajo y pégala antes de cerrar esta sección.
+        2. Guarda tus fotos en images/recuerdos/ y tus videos MP4 en videos/recuerdos/.
+        3. Cambia el título, la fecha, la descripción y los nombres de los archivos.
+        4. Si solo publicarás una foto o un video, borra el otro elemento <img> o <video>.
+        5. Al publicar tu primer recuerdo, borra el aviso vacío de arriba.
+        6. En la página estática no hay una carga automática desde el navegador: se copian los archivos a estas carpetas y se guardan los cambios en VS Code.
+      -->
+      <!-- PLANTILLA PARA COPIAR Y COMPLETAR: elimina los comentarios externos para publicarla.
+      <article class="memory-card">
+        <div class="memory-card__media">
+          <img src="images/recuerdos/fiesta-ejemplo.jpg" alt="Decoración de la celebración" loading="lazy">
+          <video controls preload="metadata" poster="images/recuerdos/fiesta-ejemplo.jpg">
+            <source src="videos/recuerdos/fiesta-ejemplo.mp4" type="video/mp4">
+            Tu navegador no puede reproducir este video.
+          </video>
+        </div>
+        <div class="memory-card__body">
+          <p class="memory-card__date"><time datetime="2026-08-15">15 de agosto de 2026</time></p>
+          <h2>Nombre de la celebración</h2>
+          <p>Cuenta en una frase qué hizo especial este encuentro y qué detalles preparó Eventos Amy.</p>
+        </div>
+      </article>
+      -->
+    </section>
+  </main>
+
+  <footer class="site-footer"><p>© <span id="year"></span> Eventos Amy · Historias para recordar y compartir.</p></footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="ui-sounds.js"></script>
+</body>
+</html>
